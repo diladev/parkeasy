@@ -10,6 +10,18 @@
 ![Vue](https://img.shields.io/badge/Vue-3.5-41B883?logo=vuedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
 ![i18n](https://img.shields.io/badge/i18n-English%20%2B%20Kurdish%20(RTL)-1d9e75)
+[![Demo video](https://img.shields.io/badge/Demo-Watch%20on%20YouTube-FF0000?logo=youtube&logoColor=white)](https://youtu.be/sU8Djcsdqi0)
+## Demo
+
+<p align="center">
+  <a href="https://youtu.be/sU8Djcsdqi0">
+    <img src="https://img.youtube.com/vi/sU8Djcsdqi0/maxresdefault.jpg" alt="Watch the short ParkEasy demo on YouTube" width="640">
+  </a>
+  <br>
+  <b>▶ Watch the short demo (about 4 min)</b>
+  <br>
+  <sub>A quick run-through showing the app working end to end. It doesn't cover every feature, so see the screenshots below for the Admin Panel and more.</sub>
+</p>
 
 ![Admin Panel overview](docs/screenshots/admin-overview.png)
 
