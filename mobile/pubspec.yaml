@@ -39,17 +39,17 @@ dependencies:
   get_it: ^9.2.1
   equatable: ^2.1.0
   bloc: ^9.2.1
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   dartz: ^0.10.1
   connectivity_plus: ^7.3.1
   lucide_icons_flutter: ^3.1.25
   pdf: ^3.12.0
   printing: ^5.14.3
   url_launcher: ^6.3.3
-  flutter_map: ^8.3.2
+  flutter_map: ^8.4.0
   latlong2: ^0.10.1
   geolocator: ^14.0.1
-  mobile_scanner: ^7.4.2
+  mobile_scanner: ^7.5.0
 
 dev_dependencies:
   flutter_test:
